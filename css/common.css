@@ -250,6 +250,66 @@ footer hr {
     border-radius: 50%;
 }
 
+/* --- Mobile Menu & Button Logic --- */
+
+/* 1. Hide the second button (Sign Up) on mobile by default */
+.nav-btn .desktop-only {
+    display: none;
+}
+
+/* 2. Style the Mobile Menu Icon */
+.mobile-menu-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: white;
+    cursor: pointer;
+    margin-left: 10px;
+    border: 1px solid gray;
+    padding: 2px 8px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.mobile-menu-toggle:hover {
+    color: #ff4d4d;
+    border-color: #ff4d4d;
+}
+
+/* 3. Adjustments for Desktop (768px and up) */
+@media (min-width: 768px) {
+
+    /* Hide the hamburger menu on desktop */
+    .mobile-menu-toggle {
+        display: none;
+    }
+
+    /* Show the second button (Sign Up) back on desktop */
+    .nav-btn .desktop-only {
+        display: block;
+    }
+}
+
+/* Optional: Class to show menu when toggled via JavaScript */
+.nav-links.active {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: black;
+    padding: 20px;
+    border-bottom: 2px solid #ff4d4d;
+    z-index: 100;
+}
+
+.nav-links.active ul {
+    flex-direction: column;
+    gap: 20px;
+}
+
 
 @media (min-width: 768px) {
     .nav-links {
@@ -284,16 +344,16 @@ footer hr {
         width: 100%;
     }
 
-    .foot-icn{
+    .foot-icn {
         border-radius: 0;
         margin: 10px 6px;
     }
 
-    .footer-logo{
+    .footer-logo {
         text-align: center;
     }
 
-    .foot-icn i:hover{
+    .foot-icn i:hover {
         border-radius: 0;
     }
 
@@ -383,7 +443,9 @@ footer hr {
         background: linear-gradient(115deg, #c44c52, rgb(158, 13, 13));
     }
 
-    .btn:hover { transform: translateY(-2px); }
+    .btn:hover {
+        transform: translateY(-2px);
+    }
 
     .btn.secondary {
         background: transparent;
@@ -405,7 +467,7 @@ footer hr {
 
 /* 4. DESKTOP STYLES (min-width: 1024px) */
 @media (min-width: 1024px) {
-    
+
     .section-first {
         grid-template-columns: 1fr 1fr;
         /* 4 Columns Layout */

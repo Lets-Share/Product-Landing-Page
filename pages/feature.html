@@ -169,10 +169,24 @@
                 </ul>
             </div>
             <div class="nav-right">
-                <div class="nav-search"><button><i class="bi bi-search"></i></button></div>
+
+                <!-- Navbar Search Button  -->
+                <div class="nav-search">
+                    <button class="button">
+                        <i class="bi bi-search"></i>
+                    </button>
+                </div>
+
+                <!-- Navbar Sign in Button  -->
                 <div class="nav-btn">
                     <button><a href="../pages/login.html">Login</a></button>
-                    <button><a href="../pages/sign.html">Sign in</a></button>
+                    <!-- Added a class to this button to hide it on mobile -->
+                    <button class="desktop-only"><a href="../pages/sign.html">Sign up</a></button>
+                </div>
+
+                <!-- NEW: Mobile Menu Toggle Button -->
+                <div class="mobile-menu-toggle" id="menu-icon">
+                    <i class="bi bi-list"></i>
                 </div>
             </div>
         </nav>
@@ -319,6 +333,8 @@
         </div>
     </footer>
 
+
+    <script src="../js/script.js"></script>
 </body>
 
 </html>

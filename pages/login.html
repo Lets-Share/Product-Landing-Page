@@ -36,8 +36,6 @@
                 </ul>
             </div>
 
-            <!-- Navbar Right Side  -->
-
             <div class="nav-right">
 
                 <!-- Navbar Search Button  -->
@@ -47,11 +45,16 @@
                     </button>
                 </div>
 
-
                 <!-- Navbar Sign in Button  -->
                 <div class="nav-btn">
                     <button><a href="../pages/login.html">Login</a></button>
-                    <button><a href="../pages/sign.html">Sign up</a></button>
+                    <!-- Added a class to this button to hide it on mobile -->
+                    <button class="desktop-only"><a href="../pages/sign.html">Sign up</a></button>
+                </div>
+
+                <!-- NEW: Mobile Menu Toggle Button -->
+                <div class="mobile-menu-toggle" id="menu-icon">
+                    <i class="bi bi-list"></i>
                 </div>
             </div>
         </nav>
@@ -107,7 +110,8 @@
         </div>
     </main>
 
-    
+    <script src="../js/script.js"></script>
+
 </body>
 
 </html>

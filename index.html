@@ -13,8 +13,9 @@
         crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/common.css">
+    
     <title>Volt Edge: Where Speed Meets Cybernetic Soul.</title>
-    <link rel="icon" type="image/x-icon" href="../5th/assests/top-header.png">
+    <link rel="icon" type="image/x-icon" href="../assests/top-header.png">
 </head>
 
 <body>
@@ -24,7 +25,7 @@
         <nav class="navbar">
 
             <!-- Main Mavbar Logo  -->
-            <img src="../assests/Logo1.png" alt="">
+            <img src="../assests/Logo1.png" alt="logo">
 
 
             <!-- Navbar Links  -->
@@ -32,12 +33,10 @@
                 <ul>
                     <li><a href="../index.html" class="active">Home</a></li>
                     <li><a href="../pages/product-list.html">Product</a></li>
-                    <li><a href="../pages/feature.html">Features</a></li>
+                    <li><a href="#">Features</a></li>
                     <li><a href="../pages/contact.html">Contact</a></li>
                 </ul>
             </div>
-
-            <!-- Navbar Right Side  -->
 
             <div class="nav-right">
 
@@ -48,11 +47,16 @@
                     </button>
                 </div>
 
-
                 <!-- Navbar Sign in Button  -->
                 <div class="nav-btn">
                     <button><a href="../pages/login.html">Login</a></button>
-                    <button><a href="../pages/sign.html">Sign in</a></button>
+                    <!-- Added a class to this button to hide it on mobile -->
+                    <button class="desktop-only"><a href="../pages/sign.html">Sign up</a></button>
+                </div>
+
+                <!-- NEW: Mobile Menu Toggle Button -->
+                <div class="mobile-menu-toggle" id="menu-icon">
+                    <i class="bi bi-list"></i>
                 </div>
             </div>
         </nav>
@@ -200,7 +204,7 @@
         <div class="footer">
 
             <div class="footer-logo">
-                <img src="../assests/Logo1.png" alt="logo" >
+                <img src="../assests/Logo1.png" alt="logo">
                 <!-- <hr class="divider3"> -->
             </div>
 
@@ -243,7 +247,7 @@
                         <li><a href="#">Social Media</a></li>
                     </ul>
                 </div>
-                
+
             </div>
 
 
@@ -277,8 +281,8 @@
         </div>
     </footer>
 
+
+    <script src="../js/script.js"></script>
 </body>
 
-
 </html>
-
