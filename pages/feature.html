@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Fonts & Icons (Keeping your existing setup) -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Poppins:ital,wght@0,100;0,400;0,700&display=swap');
+    </style>
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Link to your existing CSS files -->
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/style.css">
+
+    <title>The Technology | Volt Edge Features</title>
+
+    <style>
+        /* Unique Features Page Styling */
+        .features-hero {
+            padding: 100px 5%;
+            text-align: center;
+            background: radial-gradient(circle at top, #300a0a 0%, #000 70%);
+        }
+
+        .features-hero h1 {
+            font-family: "Orbitron", sans-serif;
+            font-size: 3.5rem;
+            color: white;
+            text-shadow: 0 0 20px #ff4d4d;
+            margin-bottom: 20px;
+        }
+
+        .features-hero p {
+            color: #888;
+            max-width: 700px;
+            margin: auto;
+            font-size: 1.1rem;
+        }
+
+        /* The Tech Grid */
+        .tech-showcase {
+            width: 90%;
+            margin: -50px auto 100px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        /* Enhanced Card for Features */
+        .tech-card {
+            background: rgba(20, 20, 20, 0.8);
+            border: 1px solid #333;
+            padding: 40px;
+            border-radius: 4px;
+            /* Sharp edges look more industrial */
+            position: relative;
+            overflow: hidden;
+            transition: 0.4s;
+            backdrop-filter: blur(10px);
+        }
+
+        /* Glowing corner effect like your landing page */
+        .tech-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 20px;
+            height: 20px;
+            border-top: 2px solid #ff4d4d;
+            border-left: 2px solid #ff4d4d;
+        }
+
+        .tech-card:hover {
+            border-color: #ff4d4d;
+            box-shadow: 0 0 30px rgba(255, 0, 0, 0.2);
+            transform: translateY(-5px);
+        }
+
+        .tech-card i {
+            font-size: 3rem;
+            color: #ff4d4d;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .tech-card h2 {
+            font-family: "Orbitron", sans-serif;
+            color: white;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .tech-card p {
+            color: #aaa;
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        /* Large Visual Feature Section */
+        .feature-split {
+            display: flex;
+            align-items: center;
+            padding: 100px 10%;
+            gap: 50px;
+            background: #050505;
+        }
+
+        .feature-split.reverse {
+            flex-direction: row-reverse;
+        }
+
+        .feature-text {
+            flex: 1;
+        }
+
+        .feature-image {
+            flex: 1;
+            text-align: center;
+        }
+
+        .feature-image img {
+            width: 100%;
+            max-width: 500px;
+            filter: drop-shadow(0 0 40px rgba(255, 0, 0, 0.3));
+        }
+
+        .feature-text h3 {
+            font-family: "Orbitron", sans-serif;
+            color: #ff4d4d;
+            letter-spacing: 4px;
+            margin-bottom: 10px;
+        }
+
+        .feature-text h2 {
+            font-family: "Orbitron", sans-serif;
+            font-size: 2.5rem;
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        @media (max-width: 900px) {
+            .feature-split {
+                flex-direction: column !important;
+                text-align: center;
+            }
+
+            .features-hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <img src="../assests/Logo1.png" alt="logo">
+            <div class="nav-links hide">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../pages/product-list.html">Product</a></li>
+                    <li><a href="../pages/feature.html" class="active">Features</a></li>
+                    <li><a href="../pages/contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="nav-right">
+                <div class="nav-search"><button><i class="bi bi-search"></i></button></div>
+                <div class="nav-btn">
+                    <button><a href="../pages/login.html">Login</a></button>
+                    <button><a href="../pages/sign.html">Sign in</a></button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="features-hero">
+            <p style="color: #ff4d4d; letter-spacing: 10px; font-weight: bold;">CORE ARCHITECTURE</p>
+            <h1>THE TECHNOLOGY</h1>
+            <p>We don't just build hardware; we forge weapons. Explore the cybernetic innovations that drive Volt Edge
+                peripherals to the top of the leaderboard.</p>
+        </section>
+
+        <!-- Tech Grid -->
+        <section class="tech-showcase">
+            <div class="tech-card">
+                <i class="bi bi-cpu"></i>
+                <h2>VOLT-SENSE AI</h2>
+                <p>An intelligent algorithm that predicts your next flick. It smooths out micro-jitters without adding a
+                    single millisecond of latency.</p>
+            </div>
+            <div class="tech-card">
+                <i class="bi bi-lightning-charge"></i>
+                <h2>HYPERSPEED 4K</h2>
+                <p>True 4,000Hz wireless polling rate. That's 4 times faster than standard gaming mice. Absolute 1:1
+                    input tracking.</p>
+            </div>
+            <div class="tech-card">
+                <i class="bi bi-shield-shaded"></i>
+                <h2>ULTRA-SHELL</h2>
+                <p>An exoskeleton inspired by aerospace engineering. Weighing only 60g while maintaining a rock-solid
+                    structural integrity.</p>
+            </div>
+            <div class="tech-card">
+                <i class="bi bi-optical-audio"></i>
+                <h2>OPTICAL GEN-3</h2>
+                <p>Light-based switches that eliminate debounce delay entirely. Rated for 90 million clicks with zero
+                    failure rate.</p>
+            </div>
+        </section>
+
+        <!-- Split View: Feature 1 -->
+        <section class="feature-split">
+            <div class="feature-text">
+                <h3>VISUALS</h3>
+                <h2>VOLT-LINK RGB</h2>
+                <p style="color: #888; margin-bottom: 25px;">Sync your entire arsenal with 16.8 million colors. The
+                    Volt-Link software allows for "Reactive Lighting"—the gear pulses red when your health is low
+                    in-game.</p>
+                <div class="section-sec-btn" style="text-align: left;">
+                    <button style="padding: 10px 30px;"><a href="#">DOWNLOAD SOFTWARE</a></button>
+                </div>
+            </div>
+            <div class="feature-image">
+                <!-- Placeholder for a high-tech mouse/keyboard image -->
+                <img src="../assests/specifics.png" alt="RGB Tech">
+            </div>
+        </section>
+
+        <!-- Split View: Feature 2 (Reversed) -->
+        <section class="feature-split reverse" style="background: #000;">
+            <div class="feature-text">
+                <h3>ENDURANCE</h3>
+                <h2>ZERO-GRAVITY FEET</h2>
+                <p style="color: #888; margin-bottom: 25px;">100% Virgin-grade PTFE feet. We've rounded the edges to
+                    ensure the smoothest glide on any mousepad surface. It feels like your mouse is floating.</p>
+            </div>
+            <div class="feature-image">
+                <img src="../products/mouse.png" alt="Mouse Glide">
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer (Copy-pasted from your index.html for consistency) -->
+    <footer>
+        <div class="footer">
+            <div class="footer-logo">
+                <img src="../assests/Logo1.png" alt="logo">
+            </div>
+            <div class="footer-links">
+                <div class="foot-sec">
+                    <h3>Shop</h3>
+
+                    <ul>
+                        <li><a href="#">Gaming Mice</a></li>
+                        <li><a href="#">Keyboards</a></li>
+                        <li><a href="#">Headsets</a></li>
+                        <li><a href="#">Apparel</a></li>
+                    </ul>
+                </div>
+
+                <hr>
+
+
+                <div class="foot-sec">
+                    <h3>Support</h3>
+
+                    <ul>
+                        <li><a href="#">Drivers & Software</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Warranty</a></li>
+                    </ul>
+                </div>
+
+                <hr>
+
+                <div class="foot-sec">
+                    <h3>Community</h3>
+
+                    <ul>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Forums</a></li>
+                        <li><a href="#">Social Media</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-icons">
+                <div class="X foot-icn">
+                    <i class="bi bi-twitter-x"></i>
+                </div>
+
+                <div class="yt foot-icn">
+                    <i class="bi bi-youtube"></i>
+                </div>
+
+                <div class="discord foot-icn">
+                    <i class="bi bi-discord"></i>
+                </div>
+
+                <div class="twit foot-icn">
+                    <i class="bi bi-twitter"></i>
+                </div>
+
+                <div class="pin foot-icn">
+                    <i class="bi bi-pinterest"></i>
+                </div>
+
+                <div class="insta foot-icn">
+                    <i class="bi bi-instagram"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
